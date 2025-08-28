@@ -102,5 +102,6 @@ If you are developing a production application, we recommend using TypeScript wi
 		Step 2:- npm install
 			(Faced Error related to npm and disk used chatgpt to solve)
 			Link for chatgpt- (https://chatgpt.com/share/68affe7b-6288-8013-8458-2600887cc68a)
+			npm install --legacy-peer-deps
 		
 		Step 3:- Created files named as BookFinder.jsx and BookFinder.module.css
